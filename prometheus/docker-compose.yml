@@ -29,7 +29,7 @@ services:
     ports:
       - "9090:9090"
 
-  grafanaa:
+  grafana:
     image: grafana/grafana:8.3.3
     depends_on:
       - prometheus
